@@ -44,6 +44,7 @@ INSTALLED_APPS = [
     "bakerydemo.locations",
     "bakerydemo.recipes",
     "bakerydemo.search",
+    "bakerydemo.wagtailcalendar",
     "wagtail.embeds",
     "wagtail.sites",
     "wagtail.users",
